@@ -1,0 +1,18 @@
+{
+  "name": "js-functional-programming-practice",
+  "version": "1.0.0",
+  "description": "JavaScript函数式编程实践示例",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "examples": "node examples/index.js"
+  },
+  "keywords": ["functional-programming", "javascript", "fp", "immutability", "pure-functions"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ramda": "^0.29.1"
+  }
+}
